@@ -1,0 +1,345 @@
+[debug] [2025-11-07T19:14:01.728Z] ----------------------------------------------------------------------
+[debug] [2025-11-07T19:14:01.729Z] Command:       /opt/homebrew/Cellar/node/25.1.0_1/bin/node /opt/homebrew/bin/firebase init
+[debug] [2025-11-07T19:14:01.730Z] CLI Version:   14.24.0
+[debug] [2025-11-07T19:14:01.730Z] Platform:      darwin
+[debug] [2025-11-07T19:14:01.730Z] Node Version:  v25.1.0
+[debug] [2025-11-07T19:14:01.730Z] Time:          Fri Nov 07 2025 20:14:01 GMT+0100 (Central European Standard Time)
+[debug] [2025-11-07T19:14:01.730Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/casfuk/claude-playground/DLFitnessBookings
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-07T19:14:12.078Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:14:12.079Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:14:12.079Z] Checked if tokens are valid: false, expires at: 1762524595074
+[debug] [2025-11-07T19:14:12.080Z] Checked if tokens are valid: false, expires at: 1762524595074
+[debug] [2025-11-07T19:14:12.080Z] > refreshing access token with scopes: []
+[debug] [2025-11-07T19:14:12.081Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-07T19:14:12.081Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T19:14:12.283Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-07T19:14:12.284Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-07T19:14:12.300Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings [none]
+[debug] [2025-11-07T19:14:12.985Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings 200
+[debug] [2025-11-07T19:14:12.986Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings {"projectId":"dlfitness-bookings","projectNumber":"264214664633","displayName":"DLFitness Bookings","name":"projects/dlfitness-bookings","resources":{"hostingSite":"dlfitness-bookings"},"state":"ACTIVE","etag":"1_be758cf0-af7d-4090-a7d0-1afbeda07566"}
+[info] i  Using project dlfitness-bookings (DLFitness Bookings) . 
+[info] 
+=== Dataconnect Setup
+[debug] [2025-11-07T19:14:12.998Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:12.998Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:12.998Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/dlfitness-bookings/billingInfo [none]
+[debug] [2025-11-07T19:14:13.992Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/dlfitness-bookings/billingInfo 200
+[debug] [2025-11-07T19:14:13.992Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/dlfitness-bookings/billingInfo {"name":"projects/dlfitness-bookings/billingInfo","projectId":"dlfitness-bookings","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-11-07T19:14:13.995Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:13.995Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:13.995Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/-/services [none]
+[debug] [2025-11-07T19:14:15.149Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/-/services 200
+[debug] [2025-11-07T19:14:15.149Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/-/services {"services":[{"name":"projects/dlfitness-bookings/locations/europe-central2/services/casfuk","createTime":"2025-11-07T13:12:39.456443269Z","updateTime":"2025-11-07T13:13:47.792767781Z","uid":"d800d4c4-3d61-44aa-a8e7-68a90364a587","reconciling":false,"etag":"-qKL_jr2gIZFj2t7LMUDblNonoe8oFB6Ph0jeaQGlwc"}]}
+[debug] [2025-11-07T19:14:23.003Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.003Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.004Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/schemas/main [none]
+[debug] [2025-11-07T19:14:23.476Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/schemas/main 200
+[debug] [2025-11-07T19:14:23.477Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/schemas/main {"name":"projects/dlfitness-bookings/locations/europe-central2/services/casfuk/schemas/main","createTime":"2025-11-07T13:12:50.542757518Z","updateTime":"2025-11-07T13:13:47.897797359Z","source":{"files":[{"path":"schema.gql","content":"type User @table {\n  email: String!\n  passwordHash: String!\n  displayName: String!\n  createdAt: Timestamp!\n  phoneNumber: String\n  address: String\n  role: String\n  stripeCustomerId: String\n}\n\ntype Gym @table {\n  name: String!\n  address: String!\n  createdAt: Timestamp!\n  contactEmail: String\n  contactPhone: String\n}\n\ntype ClassType @table {\n  name: String!\n  description: String!\n  durationMinutes: Int\n  maxCapacity: Int\n}\n\ntype ClassSession @table {\n  gym: Gym!\n  classType: ClassType!\n  startTime: Timestamp!\n  endTime: Timestamp!\n  date: Date!\n  maxSlots: Int!\n  instructor: String\n}\n\ntype Booking @table(key: [\"user\", \"classSession\"]) {\n  user: User!\n  classSession: ClassSession!\n  bookedAt: Timestamp!\n  qrCode: String\n}\n\ntype SubscriptionType @table {\n  name: String!\n  price: Float!\n  durationDays: Int!\n  createdAt: Timestamp!\n  description: String\n  stripeProductId: String\n}\n\ntype UserSubscription @table(key: [\"user\", \"subscriptionType\"]) {\n  user: User!\n  subscriptionType: SubscriptionType!\n  startDate: Date!\n  endDate: Date!\n  status: String!\n  createdAt: Timestamp!\n  stripeSubscriptionId: String\n}\n\ntype Referral @table {\n  referrerUser: User!\n  referredUser: User!\n  status: String!\n  createdAt: Timestamp!\n  pointsAwardedToReferrer: Int\n  discountAppliedToFriend: Float\n}"}]},"uid":"0af614ca-4289-4597-a3d9-66c6fcb75706","reconciling":false,"datasources":[{"postgresql":{"ephemeral":true}}],"etag":"WY9pyNIId-1iIyCtAJDU_IFB_fwrm9UcQgxgxZq3hms"}
+[debug] [2025-11-07T19:14:23.478Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.478Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.478Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/connectors pageSize=100&pageToken=&fields=connectors.name%2Cconnectors.source.files
+[debug] [2025-11-07T19:14:23.629Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/connectors 200
+[debug] [2025-11-07T19:14:23.629Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/dlfitness-bookings/locations/europe-central2/services/casfuk/connectors {}
+[info] ✔  dataconnect: Detected existing apps . (web) 
+[info] ✔  Wrote dataconnect/dataconnect.yaml 
+[info] ✔  Wrote dataconnect/schema/schema.gql 
+[info] ✔  Wrote dataconnect/example/connector.yaml 
+[info] ✔  Wrote dataconnect/example/connector.yaml 
+[info] i  dataconnect: Installing the generated SDKs ... 
+[debug] [2025-11-07T19:14:23.667Z] defaultcredentials: writing to file /Users/casfuk/.config/firebase/59_carmen_googlemail.com_application_default_credentials.json
+[error] ⬢  dataconnect: Failed to generate Data Connect SDKs
+Command failed with exit code 1 
+[info] ✔  dataconnect: Installed generated SDKs for . (web) 
+[info] i  Visit https://firebase.google.com/docs/data-connect/web-sdk#react for more information on how to set up React Generated SDKs for Firebase Data Connect 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-11-07T19:14:23.780Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.780Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:23.780Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases [none]
+[debug] [2025-11-07T19:14:24.418Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases 200
+[debug] [2025-11-07T19:14:24.418Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases {"databases":[{"name":"projects/dlfitness-bookings/databases/(default)","uid":"2c72cfa6-d973-4218-b8c2-95a6e90bf80b","createTime":"2025-11-07T18:41:26.262663Z","updateTime":"2025-11-07T18:41:26.262663Z","locationId":"eur3","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-11-07T18:41:26.262663Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"e","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IJmfwurf4JADMJfL8LvY4JAD"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-07T19:14:24.424Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:24.424Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:24.424Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases pageSize=10&pageToken=
+[debug] [2025-11-07T19:14:25.417Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases 200
+[debug] [2025-11-07T19:14:25.418Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases {"releases":[{"name":"projects/dlfitness-bookings/releases/cloud.firestore","rulesetName":"projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021","createTime":"2025-11-07T18:41:32.867155Z","updateTime":"2025-11-07T19:12:50.642267Z"}]}
+[debug] [2025-11-07T19:14:25.419Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:25.419Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:25.419Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 [none]
+[debug] [2025-11-07T19:14:26.088Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 200
+[debug] [2025-11-07T19:14:26.088Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 [omitted]
+[info] i  Downloaded the existing Firestore Security Rules from the Firebase console 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-07T19:14:52.980Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:52.981Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:52.981Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:52.981Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:14:52.981Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-11-07T19:14:52.983Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-11-07T19:14:53.253Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-11-07T19:14:53.254Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-11-07T19:14:53.254Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-11-07T19:14:53.254Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/dlfitness-bookings/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] ✔  Wrote firestore.rules 
+[info] ✔  Wrote firestore.indexes.json 
+[info] 
+=== Genkit Setup
+[debug] [2025-11-07T19:15:03.105Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:15:03.105Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:15:03.105Z] [iam] checking project dlfitness-bookings for permissions ["firebase.projects.get"]
+[debug] [2025-11-07T19:15:03.106Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:03.106Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:03.106Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions [none]
+[debug] [2025-11-07T19:15:03.106Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:15:03.107Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-07T19:15:04.453Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions 200
+[debug] [2025-11-07T19:15:04.454Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] ✔  Wrote functions/package.json 
+[info] ✔  Wrote functions/.eslintrc.js 
+[info] ✔  Wrote functions/tsconfig.dev.json 
+[info] ✔  Wrote functions/tsconfig.json 
+[info] ✔  Wrote functions/src/index.ts 
+[info] ✔  Wrote functions/.gitignore 
+[info] 
+[info] i  genkit: Installing Genkit CLI version 1.22.0
+ 
+[info] i  aiplatform: ensuring required API aiplatform.googleapis.com is enabled... 
+[debug] [2025-11-07T19:15:46.551Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:46.551Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:46.551Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com [none]
+[debug] [2025-11-07T19:15:46.551Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:15:47.871Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com 200
+[debug] [2025-11-07T19:15:47.871Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com [omitted]
+[warn] ⚠  aiplatform: missing required API aiplatform.googleapis.com. Enabling now... 
+[debug] [2025-11-07T19:15:47.872Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:47.872Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:15:47.872Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com:enable [none]
+[debug] [2025-11-07T19:15:47.872Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com:enable x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:15:48.913Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com:enable 200
+[debug] [2025-11-07T19:15:48.914Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/dlfitness-bookings/services/aiplatform.googleapis.com:enable [omitted]
+[info] i  genkit: Installing NPM packages for genkit 
+[info] ✔  genkit: Successfully installed NPM packages 
+[info] i  genkit: Updating tsconfig.json 
+[info] ✔  genkit: Successfully updated tsconfig.json 
+[info] i  genkit: Updating package.json 
+[info] ✔  genkit: Successfully updated package.json 
+[info] Telemetry data can be used to monitor and gain insights into your AI features. There may be a cost associated with using this feature. See https://firebase.google.com/docs/genkit/observability/telemetry-collection.
+[info] i  genkit: Generating sample file 
+[info] ✔  genkit: Successfully generated sample file (src/genkit-sample.ts) 
+[info] 
+[info] 
+Login to Google Cloud using:
+[info]     gcloud auth application-default login --project dlfitness-bookings
+
+[info] Then start the Genkit developer experience by running:
+[info]     cd functions && npm run genkit:start
+[info] 
+=== Functions Setup
+[debug] [2025-11-07T19:16:34.822Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:16:34.823Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:16:34.823Z] [iam] checking project dlfitness-bookings for permissions ["firebase.projects.get"]
+[debug] [2025-11-07T19:16:34.823Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:16:34.823Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:16:34.823Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions [none]
+[debug] [2025-11-07T19:16:34.823Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:16:34.823Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-07T19:16:36.008Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions 200
+[debug] [2025-11-07T19:16:36.008Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] 
+Detected existing codebase(s): default
+
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[error] Invalid codebase name. Codebase must be less than 64 characters and can contain only lowercase letters, numeric characters, underscores, and dashes.
+[debug] [2025-11-07T19:17:30.571Z] ----------------------------------------------------------------------
+[debug] [2025-11-07T19:17:30.573Z] Command:       /opt/homebrew/Cellar/node/25.1.0_1/bin/node /opt/homebrew/bin/firebase init
+[debug] [2025-11-07T19:17:30.573Z] CLI Version:   14.24.0
+[debug] [2025-11-07T19:17:30.573Z] Platform:      darwin
+[debug] [2025-11-07T19:17:30.573Z] Node Version:  v25.1.0
+[debug] [2025-11-07T19:17:30.573Z] Time:          Fri Nov 07 2025 20:17:30 GMT+0100 (Central European Standard Time)
+[debug] [2025-11-07T19:17:30.573Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/casfuk/claude-playground/DLFitnessBookings
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-07T19:17:41.385Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:17:41.385Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:17:41.387Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:17:41.387Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:17:41.388Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings [none]
+[debug] [2025-11-07T19:17:42.398Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings 200
+[debug] [2025-11-07T19:17:42.399Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/dlfitness-bookings {"projectId":"dlfitness-bookings","projectNumber":"264214664633","displayName":"DLFitness Bookings","name":"projects/dlfitness-bookings","resources":{"hostingSite":"dlfitness-bookings"},"state":"ACTIVE","etag":"1_be758cf0-af7d-4090-a7d0-1afbeda07566"}
+[info] i  Using project dlfitness-bookings (DLFitness Bookings) . 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-11-07T19:17:42.415Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:17:42.415Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:17:42.415Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases [none]
+[debug] [2025-11-07T19:17:43.049Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases 200
+[debug] [2025-11-07T19:17:43.050Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases {"databases":[{"name":"projects/dlfitness-bookings/databases/(default)","uid":"2c72cfa6-d973-4218-b8c2-95a6e90bf80b","createTime":"2025-11-07T18:41:26.262663Z","updateTime":"2025-11-07T18:41:26.262663Z","locationId":"eur3","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-11-07T18:41:26.262663Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"e","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"ILDvnsng4JADMJfL8LvY4JAD"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-07T19:18:00.024Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:00.024Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:00.024Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases pageSize=10&pageToken=
+[debug] [2025-11-07T19:18:01.410Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases 200
+[debug] [2025-11-07T19:18:01.410Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/releases {"releases":[{"name":"projects/dlfitness-bookings/releases/cloud.firestore","rulesetName":"projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021","createTime":"2025-11-07T18:41:32.867155Z","updateTime":"2025-11-07T19:12:50.642267Z"}]}
+[debug] [2025-11-07T19:18:01.411Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:01.411Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:01.411Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 [none]
+[debug] [2025-11-07T19:18:02.411Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 200
+[debug] [2025-11-07T19:18:02.411Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/dlfitness-bookings/rulesets/43c91874-a435-481c-8e6f-29f62334f021 [omitted]
+[info] i  Downloaded the existing Firestore Security Rules from the Firebase console 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-07T19:18:02.664Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:02.664Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:02.664Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:02.664Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:02.664Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-11-07T19:18:02.666Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-11-07T19:18:02.921Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-11-07T19:18:02.921Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/dlfitness-bookings/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[debug] [2025-11-07T19:18:02.922Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-11-07T19:18:02.922Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/dlfitness-bookings/databases/(default)/collectionGroups/-/indexes {}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] ✔  Wrote firestore.rules 
+[info] ✔  Wrote firebase use dlfitness-bookings 
+[info] 
+=== Genkit Setup
+[debug] [2025-11-07T19:18:07.534Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:18:07.535Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:18:07.535Z] [iam] checking project dlfitness-bookings for permissions ["firebase.projects.get"]
+[debug] [2025-11-07T19:18:07.536Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:07.536Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:07.536Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions [none]
+[debug] [2025-11-07T19:18:07.536Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:18:07.536Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-07T19:18:07.766Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions 200
+[debug] [2025-11-07T19:18:07.767Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] i  Skipping write of functions/package.json 
+[info] i  functions/.eslintrc.js is unchanged 
+[info] i  functions/tsconfig.dev.json is unchanged 
+[info] i  Skipping write of functions/tsconfig.json 
+[info] i  functions/src/index.ts is unchanged 
+[info] i  functions/.gitignore is unchanged 
+[info] 
+[info] i  genkit: Installing Genkit CLI version 1.22.0
+ 
+[info] i  genkit: Installing NPM packages for genkit 
+[info] ✔  genkit: Successfully installed NPM packages 
+[info] i  genkit: Updating tsconfig.json 
+[warn] ⚠  genkit: Skipped updating tsconfig.json 
+[info] i  genkit: Updating package.json 
+[warn] ⚠  genkit: Skipped updating package.json 
+[info] 
+[info] 
+Login to Google Cloud using:
+[info]     gcloud auth application-default login --project dlfitness-bookings
+
+[info] Then start the Genkit developer experience by running:
+[info]     cd functions && npm run genkit:start
+[info] 
+=== Functions Setup
+[debug] [2025-11-07T19:18:36.778Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-07T19:18:36.778Z] > authorizing via signed-in user (59.carmen@googlemail.com)
+[debug] [2025-11-07T19:18:36.778Z] [iam] checking project dlfitness-bookings for permissions ["firebase.projects.get"]
+[debug] [2025-11-07T19:18:36.778Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:36.778Z] Checked if tokens are valid: true, expires at: 1762546451284
+[debug] [2025-11-07T19:18:36.778Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions [none]
+[debug] [2025-11-07T19:18:36.778Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions x-goog-quota-user=projects/dlfitness-bookings
+[debug] [2025-11-07T19:18:36.778Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-07T19:18:37.457Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions 200
+[debug] [2025-11-07T19:18:37.458Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/dlfitness-bookings:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] 
+Detected existing codebase(s): default
+
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[error] functions.codebase must be unique but 'default' was used more than once.

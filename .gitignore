@@ -33,6 +33,9 @@ yarn-error.*
 # local env files
 .env*.local
 
+# Firebase service account keys
+scripts/serviceAccountKey.json
+
 # typescript
 *.tsbuildinfo
 

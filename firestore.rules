@@ -1,0 +1,51 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function role() { return request.auth.token.role; }
+    function centre() { return request.auth.token.centreId; }
+    function sameCentreCreate() { return request.resource.data.centreId == centre(); }
+    function sameCentreRead() { return resource.data.centreId == centre(); }
+    function sameCentreWrite() { return request.resource.data.centreId == centre(); }
+
+    // SuperAdmin: full access
+    match /{docPath=**} {
+      allow read, write: if isSignedIn() && role() == "superAdmin";
+    }
+
+    // Classes (temporarily allow public read for testing, write only admins of same centre)
+    match /classes/{id} {
+      allow read: if true; // Temporarily open for testing
+      // allow read: if isSignedIn() && sameCentreRead(); // TODO: Re-enable after setting up auth
+      allow create, update, delete: if isSignedIn() && role() in ["admin","coach"] && sameCentreWrite();
+    }
+
+    // Bookings (user can read/write own; admins/coaches can manage same centre)
+    match /bookings/{id} {
+      allow read: if isSignedIn() && (
+        sameCentreRead() ||
+        resource.data.userId == request.auth.uid
+      );
+      allow create: if isSignedIn() && (
+        sameCentreCreate() && request.resource.data.userId == request.auth.uid ||
+        role() in ["admin","coach"] && sameCentreWrite()
+      );
+      allow update, delete: if isSignedIn() && (
+        role() in ["admin","coach"] && sameCentreWrite() ||
+        request.resource.data.userId == request.auth.uid && sameCentreWrite()
+      );
+    }
+
+    // Users (profile)
+    match /users/{uid} {
+      allow read: if isSignedIn() && (uid == request.auth.uid || role() in ["admin","coach"] && sameCentreRead());
+      allow write: if isSignedIn() && (
+        uid == request.auth.uid && sameCentreWrite() ||
+        role() in ["admin","coach"] && sameCentreWrite()
+      );
+    }
+  }
+}

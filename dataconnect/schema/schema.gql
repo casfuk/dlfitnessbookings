@@ -1,0 +1,70 @@
+type User @table {
+  email: String!
+  passwordHash: String!
+  displayName: String!
+  createdAt: Timestamp!
+  phoneNumber: String
+  address: String
+  role: String
+  stripeCustomerId: String
+}
+
+type Gym @table {
+  name: String!
+  address: String!
+  createdAt: Timestamp!
+  contactEmail: String
+  contactPhone: String
+}
+
+type ClassType @table {
+  name: String!
+  description: String!
+  durationMinutes: Int
+  maxCapacity: Int
+}
+
+type ClassSession @table {
+  gym: Gym!
+  classType: ClassType!
+  startTime: Timestamp!
+  endTime: Timestamp!
+  date: Date!
+  maxSlots: Int!
+  instructor: String
+}
+
+type Booking @table(key: ["user", "classSession"]) {
+  user: User!
+  classSession: ClassSession!
+  bookedAt: Timestamp!
+  qrCode: String
+}
+
+type SubscriptionType @table {
+  name: String!
+  price: Float!
+  durationDays: Int!
+  createdAt: Timestamp!
+  description: String
+  stripeProductId: String
+}
+
+type UserSubscription @table(key: ["user", "subscriptionType"]) {
+  user: User!
+  subscriptionType: SubscriptionType!
+  startDate: Date!
+  endDate: Date!
+  status: String!
+  createdAt: Timestamp!
+  stripeSubscriptionId: String
+}
+
+type Referral @table {
+  referrerUser: User!
+  referredUser: User!
+  status: String!
+  createdAt: Timestamp!
+  pointsAwardedToReferrer: Int
+  discountAppliedToFriend: Float
+}
